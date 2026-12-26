@@ -1,0 +1,2 @@
+// Match school names starting with Holberton.
+db.school.find({ name: /^Holberton/ })
