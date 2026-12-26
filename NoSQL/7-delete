@@ -1,0 +1,2 @@
+// Remove all documents matching the school name.
+db.school.deleteMany({ name: "Holberton school" })

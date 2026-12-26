@@ -1,0 +1,2 @@
+// Select my_db, which is created on its first write.
+use my_db
