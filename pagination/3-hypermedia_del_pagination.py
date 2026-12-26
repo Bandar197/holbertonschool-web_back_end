@@ -2,7 +2,7 @@
 """Paginate by stable row indices even when rows have been deleted."""
 
 import csv
-from typing import Dict, List, Optional
+from typing import Dict, List
 
 
 class Server:
@@ -30,8 +30,7 @@ class Server:
             self.__indexed_dataset = dict(enumerate(self.dataset()))
         return self.__indexed_dataset
 
-    def get_hyper_index(self, index: Optional[int] = None,
-                        page_size: int = 10) -> Dict:
+    def get_hyper_index(self, index: int = None, page_size: int = 10) -> Dict:
         """Read up to page_size live rows, skipping deleted positions."""
         if index is None:
             index = 0
